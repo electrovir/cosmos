@@ -1,0 +1,1 @@
+export{t as loadBodyAssets,n as loadSmallSurfaceColor,r as loadStarCatalog}from"./body-assets-1bv1LxK2.js";
